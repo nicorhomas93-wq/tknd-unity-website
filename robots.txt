@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap für Suchmaschinen
+Sitemap: https://tknd-unity-gbr.com/sitemap.xml

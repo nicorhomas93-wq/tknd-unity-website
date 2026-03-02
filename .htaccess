@@ -1,0 +1,18 @@
+DirectoryIndex index.php index.html index.htm
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^(index\.php|.*\.php|assets/.*|.*\.html|.*\.css|.*\.js|.*\.png|.*\.jpg|.*\.jpeg|.*\.svg)$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . index.php [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|php)$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+    Header set Pragma "no-cache"
+    Header set Expires 0
+  </FilesMatch>
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+</IfModule>

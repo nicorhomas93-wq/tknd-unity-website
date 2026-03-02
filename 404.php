@@ -1,0 +1,1 @@
+<?php http_response_code(404); ?><!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="assets/css/styles.css"><title>404</title></head><body><main class="section"><div class="container"><h1>404 – Seite nicht gefunden</h1><p><a href="/index.php">Zur Startseite</a></p></div></main></body></html>

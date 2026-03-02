@@ -1,0 +1,147 @@
+/* TKND Unity GbR – Website-Styles inkl. Mobile */
+:root {
+  --bg: #0a1216;
+  --panel: #0f151a;
+  --text: #e6f2ff;
+  --border: #1b222c;
+  --muted: #cbd6e0;
+  --orange: #f97316;
+  --teal: #0ea5e9;
+  --header-h: 64px;
+  --container: min(1100px, 100% - 2rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container { max-width: 1100px; margin: 0 auto; padding: 0 1rem; }
+.wrap { max-width: 1100px; margin: 0 auto; padding: 24px; }
+
+/* Header & Nav */
+.site-header { background: var(--panel); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
+.site-header .nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem; min-height: var(--header-h); }
+.brand { display: flex; align-items: center; gap: 0.75rem; }
+.brand a { display: flex; }
+.site-logo { height: 40px; width: auto; display: block; }
+.brand .name { font-weight: 600; font-size: 1.05rem; }
+.nav-links { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+.nav-links a { padding: 0.5rem 0.75rem; color: var(--text); text-decoration: none; border-radius: 8px; transition: background 0.2s, color 0.2s; }
+.nav-links a:hover { background: rgba(255,255,255,0.08); }
+.nav-links a[aria-current="page"] { font-weight: 600; background: rgba(14, 165, 233, 0.15); }
+.nav-toggle { display: none; background: transparent; border: 1px solid var(--border); color: var(--text); padding: 0.5rem 1rem; border-radius: 8px; font: inherit; cursor: pointer; }
+.nav-toggle:hover { background: rgba(255,255,255,0.08); }
+
+@media (max-width: 768px) {
+  .nav-toggle { display: block; }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--panel);
+    border-bottom: 1px solid var(--border);
+    flex-direction: column;
+    padding: 1rem;
+    gap: 0.25rem;
+  }
+  .nav-links.is-open { display: flex; }
+  .site-header .nav { position: relative; }
+  .nav-links a { width: 100%; padding: 0.75rem; }
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  text-decoration: none;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.15s;
+}
+.btn:hover { opacity: 0.95; }
+.btn:active { transform: scale(0.98); }
+.btn.primary { background: linear-gradient(135deg, #38bdf8, #0ea5e9); border-color: #0ea5e9; color: #fff; font-weight: 600; }
+.btn.ghost { background: transparent; }
+.btn.orange { background: linear-gradient(135deg, #fb923c, #f97316); border-color: #f97316; color: #fff; }
+
+/* Hero & Sections */
+.hero { padding: 2.5rem 0; }
+.hero .container { max-width: 700px; }
+.hero h1 { margin: 0 0 0.75rem; font-size: clamp(1.5rem, 4vw, 2rem); line-height: 1.2; }
+.hero p { margin: 0 0 1.5rem; color: var(--muted); font-size: 1.05rem; }
+.section { padding: 2rem 0; }
+.section h2 { margin: 0 0 1.25rem; font-size: 1.35rem; }
+.cta { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
+
+/* Cards */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; }
+.card { background: linear-gradient(180deg, var(--panel), #0c1217); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; transition: border-color 0.2s; }
+.card:hover { border-color: rgba(14, 165, 233, 0.4); }
+.card h3 { margin: 0 0 0.5rem; font-size: 1.1rem; }
+.card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+/* Service grid (Leistungen) */
+.service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
+.service-card { background: linear-gradient(180deg, var(--panel), #0c1217); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; transition: border-color 0.2s, transform 0.2s; }
+.service-card:hover { border-color: rgba(14, 165, 233, 0.3); transform: translateY(-2px); }
+.service-icon { width: 48px; height: 48px; margin-bottom: 0.75rem; color: var(--teal); }
+.service-icon svg { width: 100%; height: 100%; }
+.service-card h3 { margin: 0 0 0.5rem; font-size: 1.1rem; }
+.service-card p { margin: 0 0 0.75rem; color: var(--muted); font-size: 0.95rem; }
+.bullets { list-style: none; margin: 0; padding: 0; }
+.bullets li { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem; font-size: 0.9rem; color: var(--muted); }
+.bullets li svg { flex-shrink: 0; width: 18px; height: 18px; color: var(--teal); }
+
+@media (max-width: 600px) {
+  .hero { padding: 1.5rem 0; }
+  .section { padding: 1.5rem 0; }
+  .service-grid { grid-template-columns: 1fr; }
+}
+
+/* Forms */
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.field { margin-bottom: 0.5rem; }
+.field label { display: block; margin-bottom: 0.25rem; color: var(--muted); font-size: 0.9rem; }
+input, select, textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #0c1519;
+  color: var(--text);
+  font: inherit;
+}
+input::placeholder, textarea::placeholder { color: var(--muted); opacity: 0.8; }
+textarea { min-height: 120px; resize: vertical; }
+button.btn { border: none; }
+
+@media (max-width: 600px) {
+  .grid { grid-template-columns: 1fr; }
+  .field[style*="grid-column"] { grid-column: 1 / -1; }
+}
+
+/* Notice (Erfolg/Fehler) */
+.notice { padding: 1rem; border-radius: 8px; border: 1px solid var(--border); background: rgba(14, 165, 233, 0.1); margin-bottom: 1rem; }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--border); padding: 1.5rem 0; margin-top: 2rem; background: var(--panel); }
+.site-footer .container { text-align: center; }
+.site-footer p { margin: 0.35rem 0; color: var(--muted); font-size: 0.9rem; }
+.site-footer a { color: var(--teal); text-decoration: none; }
+.site-footer a:hover { text-decoration: underline; }
+.footer-links { margin-bottom: 0.25rem; }
+.small { font-size: 0.85rem; }
+
+/* Utility */
+.num { white-space: nowrap; }

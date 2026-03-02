@@ -1,0 +1,13 @@
+{
+  "name": "tknd-unity-gbr/contact",
+  "description": "Kontaktformular mit PHPMailer (Composer)",
+  "type": "project",
+  "require": {
+    "phpmailer/phpmailer": "^7.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "": "src/"
+    }
+  }
+}
