@@ -1,0 +1,22 @@
+# Konfiguration mit sensiblen Daten (Vorlagen behalten)
+config.crm.php
+config.mail.php
+
+# Logs
+*.log
+php-error.log
+
+# Entwicklung / Debug (nicht auf Produktion belassen)
+phpinfo.php
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.idea/
+.vscode/
+*.sublime-*
+
+# Optional: Composer (wenn vendor nicht ins Repo soll)
+# /vendor/

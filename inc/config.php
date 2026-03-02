@@ -5,8 +5,10 @@ if (!defined('TKND_INC_LOADED')) {
     $GLOBALS['tknd_year'] = date('Y');
     $GLOBALS['tknd_base'] = '';
     $GLOBALS['tknd_site_url'] = 'https://tknd-unity-gbr.com';
+    $GLOBALS['tknd_api_url'] = 'https://api.tknd-unity-gbr.com';
 }
 $tknd_company = $GLOBALS['tknd_company'];
+$tknd_api_url = $GLOBALS['tknd_api_url'] ?? 'https://api.tknd-unity-gbr.com';
 $tknd_year = $GLOBALS['tknd_year'];
 $tknd_base = $GLOBALS['tknd_base'];
 $tknd_site_url = $GLOBALS['tknd_site_url'] ?? '';

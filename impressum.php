@@ -8,7 +8,7 @@ require __DIR__ . '/inc/header.php';
   <p><strong>TKND Unity GbR</strong><br>Konkordienstraße 54, 01127 Dresden<br>Telefon: <span class="num">0174&nbsp;7009163</span><br>E‑Mail: <a href="mailto:info@tknd-unity.com">info@tknd-unity.com</a></p>
   <p><strong>Vertretungsberechtigte Gesellschafter</strong>: Nico Thomas, Niklas Kaatz</p>
   <p><strong>Umsatzsteuer-ID</strong>: keine vergeben<br><strong>Steuernummer</strong>: 202/164/09907</p>
-  <p><strong>Berufshaftpflicht</strong>: (bitte ergänzen, falls vorhanden)</p>
+  <p><strong>Berufshaftpflicht</strong>: auf Anfrage</p>
   <p><strong>Haftungsausschluss</strong>: Trotz sorgfältiger inhaltlicher Kontrolle keine Haftung für externe Links; für deren Inhalte sind deren Betreiber verantwortlich.</p>
   <p><strong>Urheberrecht</strong>: Inhalte und Werke auf diesen Seiten unterliegen deutschem Urheberrecht.</p>
 </div></section>

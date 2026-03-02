@@ -1,5 +1,9 @@
 DirectoryIndex index.php index.html index.htm
 
+# Eigene 404-Seite
+ErrorDocument 404 /404.php
+# Falls die Seite in einem Unterverzeichnis liegt, ggf. anpassen: ErrorDocument 404 /dein-pfad/404.php
+
 <IfModule mod_rewrite.c>
 RewriteEngine On
 RewriteRule ^(index\.php|.*\.php|assets/.*|.*\.html|.*\.css|.*\.js|.*\.png|.*\.jpg|.*\.jpeg|.*\.svg)$ - [L]

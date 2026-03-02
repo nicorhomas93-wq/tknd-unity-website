@@ -133,6 +133,8 @@ button.btn { border: none; }
 
 /* Notice (Erfolg/Fehler) */
 .notice { padding: 1rem; border-radius: 8px; border: 1px solid var(--border); background: rgba(14, 165, 233, 0.1); margin-bottom: 1rem; }
+.notice.error { border-color: #e11d48; background: rgba(225, 29, 72, 0.12); color: #fecdd3; }
+.notice.ok { border-color: #059669; background: rgba(5, 150, 105, 0.12); color: #a7f3d0; }
 
 /* Footer */
 .site-footer { border-top: 1px solid var(--border); padding: 1.5rem 0; margin-top: 2rem; background: var(--panel); }
